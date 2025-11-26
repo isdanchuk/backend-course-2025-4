@@ -1,0 +1,19 @@
+{
+  "name": "backend-course-2025-4",
+  "version": "1.0.0",
+  "description": "Лабораторна робота №4: HTTP-сервер на Node.js (варіант 2, flights-1m.json)",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "nodemon main.js"
+  },
+  "author": "isdanchuk bc2025-4",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "fast-xml-parser": "^4.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
